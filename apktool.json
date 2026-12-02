@@ -1,0 +1,33 @@
+{
+  "apkFileName": "Loomcaa_1.0.10_src.apk",
+  "PackageInfo": {
+    "forcedPackageId": "127",
+    "renameManifestPackage": null
+  },
+  "doNotCompress": [
+    "resources.arsc",
+    "mp3",
+    "png",
+    "gif"
+  ],
+  "compressionType": false,
+  "sparseResources": false,
+  "version": "2.4.0-261120",
+  "sharedLibrary": false,
+  "VersionInfo": {
+    "versionName": "1.0.10",
+    "versionCode": "1010"
+  },
+  "UsesFramework": {
+    "ids": [1],
+    "tag": null
+  },
+  "unknownFiles": {},
+  "apkFilePath": "/storage/emulated/0/DCIM/Lomka/Loomcaa_1.0.10.apk",
+  "compactEntries": false,
+  "isFrameworkApk": false,
+  "sdkInfo": {
+    "minSdkVersion": "21",
+    "targetSdkVersion": "33"
+  }
+}

@@ -1,0 +1,65 @@
+.class public Lorg/apache/html/dom/HTMLBaseElementImpl;
+.super Lorg/apache/html/dom/HTMLElementImpl;
+
+# interfaces
+.implements Lorg/w3c/dom/html/HTMLBaseElement;
+
+
+# static fields
+.field private static final serialVersionUID:J = -0x5812dc85fd8e059L
+
+
+# direct methods
+.method public constructor <init>(Lorg/apache/html/dom/HTMLDocumentImpl;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lorg/apache/html/dom/HTMLElementImpl;-><init>(Lorg/apache/html/dom/HTMLDocumentImpl;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getHref()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "href"
+
+    invoke-virtual {p0, v0}, Lorg/apache/html/dom/HTMLBaseElementImpl;->getAttribute(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getTarget()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "target"
+
+    invoke-virtual {p0, v0}, Lorg/apache/html/dom/HTMLBaseElementImpl;->getAttribute(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public setHref(Ljava/lang/String;)V
+    .locals 1
+
+    const-string v0, "href"
+
+    invoke-virtual {p0, v0, p1}, Lorg/apache/html/dom/HTMLBaseElementImpl;->setAttribute(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public setTarget(Ljava/lang/String;)V
+    .locals 1
+
+    const-string v0, "target"
+
+    invoke-virtual {p0, v0, p1}, Lorg/apache/html/dom/HTMLBaseElementImpl;->setAttribute(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
